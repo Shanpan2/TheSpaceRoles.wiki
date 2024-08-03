@@ -1,5 +1,5 @@
-## Command
+## [Command](https://github.com/Shanpan2/TheSpaceRoles/wiki/Commands)
 
 ***
 
-## Roles
+## [Roles](https://github.com/Shanpan2/TheSpaceRoles/wiki/Roles)
